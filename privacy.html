@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="念好 App 技术支持与隐私政策">
+  <meta name="theme-color" content="#F7F1E6">
+  <title>念好｜技术支持与隐私政策</title>
+  <!--
+    上线前请按 App 实际情况复核：
+    - 是否接入统计、崩溃分析、广告或第三方 SDK
+    - 是否启用 iCloud、服务器同步、账号系统或远程推送
+    - 是否新增照片、联系人、定位、相机等权限
+    若功能变化，请同步更新本页面和 App Store Connect 隐私信息。
+  -->
+  <style>
+    :root {
+      color-scheme: light;
+      --bg:#f7f1e6;
+      --paper:#fffaf1;
+      --text:#3f3328;
+      --muted:#857665;
+      --soft:#a89b89;
+      --line:#e5d8c4;
+      --accent:#8f9472;
+      --accent-dark:#6f7459;
+      --danger:#9a645b;
+      --shadow:0 18px 48px rgba(83,64,43,.08);
+      --radius:22px;
+      --width:860px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;min-height:100vh;color:var(--text);
+      background:
+        radial-gradient(circle at 15% 0%,rgba(255,255,255,.9),transparent 32%),
+        linear-gradient(180deg,#faf5ec 0%,var(--bg) 100%);
+      font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+      line-height:1.75;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+    }
+    a{color:var(--accent-dark);text-underline-offset:4px}
+    a:hover{color:var(--text)}
+    .wrap{width:min(calc(100% - 40px),var(--width));margin:0 auto}
+    header{padding:calc(38px + env(safe-area-inset-top)) 0 34px;border-bottom:1px solid rgba(229,216,196,.72)}
+    .brand{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+    .mark{width:46px;height:46px;display:grid;place-items:center;border:1px solid rgba(143,148,114,.28);border-radius:14px;background:rgba(255,250,241,.88);box-shadow:0 8px 24px rgba(83,64,43,.06);color:var(--accent-dark);font-size:22px}
+    .brand-name{margin:0;font-size:22px;font-weight:600;letter-spacing:.08em}
+    h1{margin:0 0 14px;font-size:clamp(34px,7vw,56px);line-height:1.2;font-weight:500}
+    .lead{max-width:650px;margin:0;color:var(--muted);font-size:17px}
+    .meta{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:20px;color:var(--soft);font-size:14px}
+    nav{position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(229,216,196,.8);background:rgba(247,241,230,.9);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+    nav .wrap{display:flex;gap:8px;padding:12px 0;overflow:auto;scrollbar-width:none}
+    nav .wrap::-webkit-scrollbar{display:none}
+    nav a{flex:0 0 auto;padding:9px 14px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px}
+    nav a:hover,nav a:focus-visible{background:rgba(143,148,114,.13);color:var(--text);outline:none}
+    main{padding:44px 0 72px}
+    section{scroll-margin-top:86px;margin-bottom:48px}
+    .eyebrow{margin:0 0 6px;color:var(--accent-dark);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+    h2{margin:0 0 20px;font-size:clamp(27px,4vw,36px);font-weight:550;line-height:1.35}
+    h3{margin:30px 0 10px;font-size:20px}
+    p{margin:10px 0}
+    .card{padding:clamp(24px,5vw,38px);border:1px solid rgba(229,216,196,.82);border-radius:var(--radius);background:linear-gradient(rgba(255,250,241,.96),rgba(255,250,241,.96)),repeating-linear-gradient(0deg,rgba(100,81,58,.018) 0,rgba(100,81,58,.018) 1px,transparent 1px,transparent 4px);box-shadow:var(--shadow)}
+    .card+.card{margin-top:20px}
+    .notice{border-left:4px solid var(--accent)}
+    .contact{display:grid;gap:8px;margin-top:20px;padding:18px 20px;border-radius:16px;background:rgba(143,148,114,.1)}
+    .label{color:var(--muted);font-size:14px}
+    .email{overflow-wrap:anywhere;font-size:18px;font-weight:600}
+    ul,ol{padding-left:1.25em}
+    li+li{margin-top:8px}
+    details{border-top:1px solid var(--line)}
+    details:last-child{border-bottom:1px solid var(--line)}
+    summary{padding:18px 4px;cursor:pointer;font-weight:600;list-style:none}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"＋";float:right;color:var(--accent-dark);font-weight:400}
+    details[open] summary::after{content:"－"}
+    details p{margin:0;padding:0 4px 20px;color:var(--muted)}
+    .policy{display:grid;gap:14px;padding:0;list-style:none}
+    .policy li{padding:18px 20px;border:1px solid rgba(229,216,196,.82);border-radius:16px;background:rgba(255,255,255,.38)}
+    .policy strong{display:block;margin-bottom:4px}
+    .danger{color:var(--danger)}
+    footer{padding:28px 0 calc(42px + env(safe-area-inset-bottom));border-top:1px solid rgba(229,216,196,.78);color:var(--muted);font-size:14px;text-align:center}
+    footer p{margin:4px 0}
+    @media(max-width:560px){.wrap{width:min(calc(100% - 28px),var(--width))}main{padding-top:32px}.card{border-radius:18px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand"><div class="mark" aria-hidden="true">叶</div><p class="brand-name">念好</p></div>
+      <h1>技术支持与隐私政策</h1>
+      <p class="lead">感谢你使用「念好」。这里提供使用帮助、问题反馈方式，以及关于本地记录与个人信息保护的说明。</p>
+      <div class="meta">
+        <span>适用平台：iOS 15 及以上</span>
+        <span>生效日期：2026 年 7 月 10 日</span>
+        <span>最近更新：2026 年 7 月 10 日</span>
+      </div>
+    </div>
+  </header>
+
+  <nav aria-label="页面导航">
+    <div class="wrap">
+      <a href="#support">技术支持</a>
+      <a href="#faq">常见问题</a>
+      <a href="#privacy">隐私政策</a>
+      <a href="#rights">数据与选择</a>
+      <a href="#contact">联系我们</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section id="support">
+      <p class="eyebrow">Support</p>
+      <h2>技术支持</h2>
+      <div class="card notice">
+        <p>「念好」是一款用于记录别人曾经对你好过的事的私密小册子。当前版本以本地记录为主，不要求注册账号，也不提供社交、公开分享或人情管理功能。</p>
+        <div class="contact">
+          <span class="label">支持邮箱</span>
+          <a class="email" href="mailto:whz-apple-dev@outlook.com?subject=%E5%BF%B5%E5%A5%BD%20App%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81">whz-apple-dev@outlook.com</a>
+          <span class="label">我们会在收到邮件后尽快处理。</span>
+        </div>
+      </div>
+
+      <h3>反馈问题时建议提供</h3>
+      <ul>
+        <li>问题发生时正在使用的页面或功能。</li>
+        <li>可以复现问题的具体操作步骤。</li>
+        <li>设备型号与 iOS 系统版本。</li>
+        <li>App 版本号。</li>
+        <li>在不包含私人记录内容的前提下，附上相关截图。</li>
+      </ul>
+
+      <h3>基础排查步骤</h3>
+      <ol>
+        <li>确认已安装 App Store 提供的最新版本。</li>
+        <li>完全退出「念好」后重新打开。</li>
+        <li>确认设备剩余存储空间充足。</li>
+        <li>重新启动 iPhone 后再次尝试。</li>
+        <li>问题仍然存在时，通过支持邮箱与我们联系。</li>
+      </ol>
+    </section>
+
+    <section id="faq">
+      <p class="eyebrow">FAQ</p>
+      <h2>常见问题</h2>
+      <div class="card">
+        <details>
+          <summary>我的念好卡保存在哪里？</summary>
+          <p>当前版本的念好卡保存在你的设备本地。除非 App 后续明确提供并由你主动启用同步功能，否则记录不会上传到开发者服务器。</p>
+        </details>
+        <details>
+          <summary>删除 App 后还能恢复记录吗？</summary>
+          <p>如果记录仅保存在本地，删除 App 可能同时删除其中的数据，且可能无法恢复。删除前请确认你已经了解这一影响。</p>
+        </details>
+        <details>
+          <summary>为什么没有收到回看提醒？</summary>
+          <p>请在「念好」的设置页面确认已选择提醒频率，并在 iPhone 的“设置 → 通知 → 念好”中允许通知。关闭系统通知权限后，App 无法显示提醒。</p>
+        </details>
+        <details>
+          <summary>如何删除一条记录？</summary>
+          <p>打开对应的念好卡详情，通过右上角更多菜单或编辑入口执行删除。删除后，该记录将从当前设备中移除。</p>
+        </details>
+        <details>
+          <summary>如何清空全部数据？</summary>
+          <p>进入「设置 → 数据 → 清空全部数据」，确认后即可删除本机保存的全部念好卡。此操作通常无法撤销。</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <p class="eyebrow">Privacy</p>
+      <h2>隐私政策</h2>
+      <div class="card">
+        <h3>1. 适用范围</h3>
+        <p>本隐私政策适用于「念好」iOS App 及与其直接相关的技术支持服务。本政策用于说明我们如何处理与你使用 App 有关的信息。</p>
+
+        <h3>2. 我们收集的信息</h3>
+        <p>当前版本不要求注册账号，不读取通讯录，不分析聊天记录，不访问定位、相机、麦克风或照片，也不以广告或用户画像为目的收集个人信息。</p>
+        <p>你在 App 中主动输入的姓名、事件、细节、感受、类型和日期等内容，属于你创建的私人记录。当前版本主要将这些内容保存在你的设备本地。</p>
+
+        <h3>3. 通知权限</h3>
+        <p>当你主动开启回看提醒时，App 可能请求系统通知权限。通知权限仅用于按照你选择的频率展示回看提醒。你可以随时在 App 设置或 iPhone 系统设置中关闭通知。</p>
+
+        <h3>4. 本地存储</h3>
+        <p>念好卡、提醒偏好和部分基础设置可能存储在设备本地。我们不会因为这些本地记录而自动获得其内容。</p>
+
+        <h3>5. 信息共享、出售与追踪</h3>
+        <p>当前版本不会出售你的个人信息，不会将你的私人记录提供给广告商，也不会将这些记录用于跨 App 或跨网站追踪。</p>
+
+        <h3>6. 第三方服务</h3>
+        <p>当前版本不依赖广告 SDK，也不以用户画像为目的接入第三方分析服务。如果未来引入云同步、崩溃分析、统计或其他第三方服务，我们将根据实际处理情况更新本政策，并在需要时取得相应授权。</p>
+
+        <h3>7. 数据保存与删除</h3>
+        <p>本地记录将保存在你的设备中，直至你主动删除对应记录、清空全部数据，或从设备上删除 App。对于通过技术支持邮件主动发送给我们的信息，我们仅在处理问题所需的合理期限内保存。</p>
+
+        <h3>8. 数据安全</h3>
+        <p>我们会在产品设计与开发中采取合理措施，减少信息被未经授权访问、使用或泄露的风险。由于当前记录主要存储在你的设备中，也建议你为设备设置锁屏密码，并妥善保护设备与 Apple 账户。</p>
+
+        <h3>9. 儿童隐私</h3>
+        <p>「念好」不是专门面向儿童设计的服务。我们不会在明知的情况下主动收集儿童个人信息。如果你认为儿童信息被不当处理，请通过本页面提供的邮箱联系我们。</p>
+
+        <h3>10. 政策更新</h3>
+        <p>当产品功能、信息处理方式或相关要求发生变化时，我们可能更新本隐私政策。更新后的版本会在本页面公布，并标注最近更新日期。重大变化将在合理范围内通过 App 内提示或其他适当方式告知。</p>
+      </div>
+    </section>
+
+    <section id="rights">
+      <p class="eyebrow">Your Data</p>
+      <h2>你的数据与选择</h2>
+      <ul class="policy">
+        <li><strong>查看与修改</strong>你可以在 App 内查看和编辑自己创建的念好卡。</li>
+        <li><strong>删除单条记录</strong>你可以从念好卡详情页删除对应记录。</li>
+        <li><strong>清空全部记录</strong>你可以在设置页面清空当前设备中的全部 App 数据。</li>
+        <li><strong>管理通知</strong>你可以关闭 App 内提醒，或在 iPhone 系统设置中撤回通知权限。</li>
+        <li><strong>提出隐私问题</strong>对本政策或信息处理方式有疑问时，可以通过支持邮箱联系我们。</li>
+      </ul>
+      <p class="danger">提醒：删除本地记录、清空全部数据或删除 App 后，相关内容可能无法恢复。</p>
+    </section>
+
+    <section id="contact">
+      <p class="eyebrow">Contact</p>
+      <h2>联系我们</h2>
+      <div class="card">
+        <p>对 App 使用、故障、建议或隐私政策有任何问题，请发送邮件联系我们。</p>
+        <div class="contact">
+          <span class="label">电子邮箱</span>
+          <a class="email" href="mailto:whz-apple-dev@outlook.com">whz-apple-dev@outlook.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 念好。保留所有权利。</p>
+      <p>记得别人对你的好。</p>
+    </div>
+  </footer>
+</body>
+</html>
